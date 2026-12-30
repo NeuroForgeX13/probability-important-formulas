@@ -1,0 +1,51 @@
+1. Pure Probability
+\[
+\boxed{P(A)=\frac{\text{Favourable Outcomes}}{\text{Total Outcomes}}}
+\]
+
+2. Complementary Probability
+\[
+\boxed{P(A')=1-P(A)}
+\]
+
+3. Addition Rule (Non-Mutually Exclusive)
+Jab question mein OR ho:
+\[
+\boxed{P(A\cup B)=P(A)+P(B)-P(A\cap B)}
+\]
+
+4. Mutually Exclusive Events
+\[
+\boxed{P(A\cup B)=P(A)+P(B)}
+\]
+
+5. Independent Events
+Jab dono independent events hon:
+\[
+\boxed{P(A\cap B)=P(A)\times P(B)}
+\]
+
+6. Conditional Probability
+\[
+\boxed{P(A|B)=\frac{P(A\cap B)}{P(B)}}
+\]
+
+7. Discrete Probability Distribution
+\[
+\boxed{\sum P(X)=1}
+\]
+
+Mean (Expected Value)
+\[
+\boxed{E(X)=\mu=\sum XP(X)}
+\]
+
+Variance
+\[
+\boxed{\sigma^2=\sum X^2P(X)-\mu^2}
+\]
+
+Standard Deviation
+\[
+\boxed{\sigma=\sqrt{\sigma^2}}
+\]
